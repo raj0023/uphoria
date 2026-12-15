@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uphoria 2026</title>
+<meta name="description" content="Uphoria 2026 at Udita, 11-13 December: eight complexes, four sports, every result.">
+<meta property="og:title" content="Uphoria 2026: results and highlights">
+<meta property="og:description" content="Eight complexes, four sports, three days at Udita.">
+<meta property="og:image" content="https://scu-udita.github.io/Uphoria/img/share.jpg">
+<meta name="theme-color" content="#0f1a3d">
+<style>
+:root{--bg:#0f1a3d;--card:#1f3170;--deep:#16245a;--line:#3a4f9a;--ink:#fff8ec;--soft:#c9d3f5;--orange:#ff9f1c;--teal:#2ec4b6;--pink:#ff8fab;--yellow:#ffd166}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-wrap:break-word}
+main{max-width:560px;margin:0 auto;padding:18px 14px 40px}
+h1{margin:0;font-size:38px;line-height:1.05;font-weight:800}
+h2{margin:0 0 10px;font-size:19px;line-height:1.2;font-weight:800}
+.when{color:var(--orange);font-weight:700}
+.soft{color:var(--soft)}
+section{margin-top:22px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+img{display:block;max-width:100%}
+
+#teams{display:flex;justify-content:space-between;gap:3px;margin-top:8px}
+#teams button{flex:1;min-width:0;height:48px;padding:0;background:none;border:0;display:flex;justify-content:center;align-items:center}
+#teams span{width:100%;max-width:44px;aspect-ratio:1;border-radius:50%;background:var(--c);color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800}
+#teams [aria-expanded=true] span{box-shadow:0 0 0 2px var(--bg),0 0 0 5px #fff}
+.panel{margin-top:10px;border-radius:14px;background:var(--card);overflow:hidden}
+.panel header{background:var(--c);color:var(--bg);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.panel header h2{margin:0}
+.panel header button{background:var(--bg);color:var(--ink);border:0;border-radius:99px;padding:6px 14px;min-height:40px;font-weight:700;flex:none}
+.panel .in{padding:12px 14px}
+.share{width:100%;min-height:44px;border-radius:10px;border:2px solid var(--c);background:none;font-weight:700;margin-top:12px}
+
+.champ{background:var(--orange);color:var(--bg);border-radius:16px;padding:18px 14px;text-align:center}
+.champ b{display:block;font-size:44px;line-height:1.1;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.stats div{border-radius:14px;padding:12px 6px;text-align:center;color:var(--bg);font-size:13px;line-height:1.2;font-weight:600}
+.stats b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+
+.sports{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sports div{background:var(--c);color:var(--bg);border-radius:14px;padding:12px}
+.sports b{display:block;font-size:18px;line-height:1.2;font-weight:800;margin-top:2px}
+.sports small{display:block;margin-top:6px;font-size:12px;line-height:1.3;font-weight:600}
+
+.box{background:var(--card);border-radius:14px;padding:6px 12px}
+.pts{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.pts:first-child{border-top:0}
+.pts i{font-style:normal;width:18px;color:var(--soft);flex:none}
+.pts span{flex:1;min-width:0}
+.pts em{display:block;height:6px;border-radius:9px;background:var(--c);margin-top:4px}
+.pts b{font-size:18px;flex:none}
+
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:8px}
+.tabs button{min-height:46px;border-radius:10px;border:2px solid var(--c);background:none;font-size:13px;font-weight:700;line-height:1.15;padding:4px}
+.tabs button[aria-pressed=true]{background:var(--c);color:var(--bg)}
+details.m{border-top:1px solid var(--line)}
+details.m:first-child{border-top:0}
+details.m summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:9px 0;min-height:48px}
+details.m summary::-webkit-details-marker{display:none}
+.m .st{width:44px;flex:none;font-size:12px;color:var(--soft);line-height:1.2}
+.m .who{flex:1;min-width:0;font-size:14px}
+.m .res{flex:none;font-weight:800;font-size:13px;text-align:right;max-width:76px}
+.m summary::after{content:"+";flex:none;width:14px;color:var(--soft);font-size:18px}
+.m[open] summary::after{content:"\2212"}
+.m .more{background:var(--deep);border-radius:10px;padding:10px;margin-bottom:8px;font-size:13px}
+.rub{display:flex;justify-content:space-between;gap:10px;margin-top:8px}
+.rub span:last-child{text-align:right;flex:none;max-width:45%}
+.all{width:100%;min-height:46px;border:0;border-top:1px solid var(--line);background:none;font-weight:700;color:var(--yellow)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-size:12px;color:var(--soft);font-weight:600;text-align:right;padding:6px 2px}
+td{padding:7px 2px;border-top:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:6px}
+
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.strip button{flex:0 0 62%;scroll-snap-align:start}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pic{padding:0;border:0;background:var(--card);border-radius:12px;overflow:hidden;text-align:left}
+.pic img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.pic.wide img{aspect-ratio:16/9}
+.wides{display:grid;gap:10px}
+.pic span{display:block;padding:8px 10px;font-size:13px;font-weight:700}
+
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(100%,600px);max-width:100%;height:100%;max-height:100%}
+dialog::backdrop{background:rgba(0,0,0,.85)}
+dialog .bar{position:sticky;top:0;display:flex;justify-content:space-between;gap:8px;padding:8px;background:var(--bg)}
+dialog .bar button,dialog .bar a{min-height:44px;border-radius:10px;border:0;padding:10px 18px;font-weight:700;text-decoration:none}
+dialog .bar button{background:var(--orange);color:var(--bg)}
+dialog .bar a{background:var(--card);color:var(--ink)}
+dialog img{width:100%;height:auto}
+footer{margin-top:28px;text-align:center;font-size:13px;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+  <div class="when">Udita, 11–13 December</div>
+  <h1>Uphoria 2026</h1>
+  <p class="soft" style="margin:8px 0 0">Uphoria 2026 has concluded. Three days, four sports, and here is how it all went.</p>
+
+  <section aria-labelledby="h-teams">
+    <h2 id="h-teams" style="font-size:15px;margin:0">Tap your complex</h2>
+    <div id="teams"></div>
+    <div id="panel" aria-live="polite"></div>
+  </section>
+
+  <section>
+    <div class="champ">Overall champions<b>Udita</b>96 championship points</div>
+    <div class="stats">
+      <div style="background:var(--teal)"><b>260</b>people registered</div>
+      <div style="background:var(--pink)"><b>148</b>visitors at our gate</div>
+      <div style="background:var(--yellow)"><b>778</b>free drinks served</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Sport champions</h2>
+    <div class="sports">
+      <div style="--c:#d4f04a">Tennis<b>Udita</b><small>MVP: Pratik M, Utsav-Utsarg</small></div>
+      <div style="--c:#ff9f1c">Table tennis<b>Urbana</b><small>Player of the tournament: Aarav D</small></div>
+      <div style="--c:#ff8fbd">Women's cricket<b>Deeshari Megacity</b><small>Unbeaten</small></div>
+      <div style="--c:#8fb0ff">Men's cricket<b>Urbana and Deeshari Megacity</b><small>MVP: Rahul S. Golden Ball: Krishnendu S</small></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Points table</h2>
+    <div class="box" id="points"></div>
+  </section>
+
+  <section>
+    <h2>All results</h2>
+    <div class="tabs" id="tabs"></div>
+    <div class="box" id="matches"></div>
+    <div id="tables"></div>
+  </section>
+
+  <section>
+    <h2>One-pagers</h2>
+    <div class="wides" id="onepagers"></div>
+  </section>
+
+  <section>
+    <h2>The Uphoria story</h2>
+    <div class="strip" id="story"></div>
+  </section>
+
+  <section>
+    <h2>Each sport in numbers</h2>
+    <div class="grid" id="sportpics"></div>
+  </section>
+
+  <footer>
+    <div id="visits" hidden></div>
+    Looking forward to the next Uphoria.<br>
+  </footer>
+</main>
+
+<dialog id="viewer" aria-label="Picture">
+  <div class="bar"><button type="button" id="close">Close</button><a id="save" download>Save picture</a></div>
+  <img id="big" alt="">
+</dialog>
+
+<script>
+var R = {"fixtures":[{"id":"CRW-02","sport":"CRW","stage":"Group","group":"RR","day":"Fri 11 Dec","a":"UDI","b":"DSM","winner":"DSM","summary":"Deeshari Megacity won by 8 wickets (Udita 77/1 in 6 ov, Deeshari Megacity 78/0 in 3.3 ov)","tie":null,"status":"Done"},{"id":"CRM-B03","sport":"CRM","stage":"Group","group":"B","day":"Fri 11 Dec","a":"DSM","b":"USB","winner":"DSM","summary":"Deeshari Megacity won by 5 wickets (Urban Sabujayan 74/8 in 6.5 ov, Deeshari Megacity 78/3 in 6.0 ov)","tie":null,"status":"Done"},{"id":"CRM-A03","sport":"CRM","stage":"Group","group":"A","day":"Fri 11 Dec","a":"UDI","b":"UTU","winner":"UDI","summary":"Udita won by 7 wickets (Utsav-Utsarg 100/1 in 8.0 ov, Udita 101/1 in 5.4 ov)","tie":null,"status":"Done"},{"id":"CRM-A01","sport":"CRM","stage":"Group","group":"A","day":"Sat 12 Dec","a":"UDI","b":"OZO","winner":"OZO","summary":"Ozone won by 16 runs (Ozone 119/1 in 8.0 ov, Udita 103/5 in 8.0 ov)","tie":null,"status":"Done"},{"id":"CRM-B01","sport":"CRM","stage":"Group","group":"B","day":"Sat 12 Dec","a":"USB","b":"UTO","winner":"USB","summary":"Urban Sabujayan won by 5 wickets (Utopia 114/5 in 8.0 ov, Urban Sabujayan 115/3 in 5.1 ov)","tie":null,"status":"Done"},{"id":"TT-08","sport":"TT","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"OZO","b":"URB","winner":"URB","summary":"Urbana beat Ozone 2-1 (S1 9-11, 7-11; D 6-11, 6-11; S2 11-6, 11-8)","tie":{"a":1,"b":2,"rubbers":{"S1":[[9,11],[7,11]],"D":[[6,11],[6,11]],"S2":[[11,6],[11,8]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Siddhran G"],"D":["Dr. Shankar S","Alakraj D"],"S2":["Dr. Shankar S"]},"B":{"S1":["Aarav D"],"D":["Aarav D","Apaar A"],"S2":["Sanjay D"]}}},{"id":"CRM-A04","sport":"CRM","stage":"Group","group":"A","day":"Sat 12 Dec","a":"OZO","b":"URB","winner":"URB","summary":"Urbana won by 5 wickets (Ozone 72/8 in 7.2 ov, Urbana 76/3 in 4.4 ov)","tie":null,"status":"Done"},{"id":"TT-07","sport":"TT","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"UTO","b":"USB","winner":"USB","summary":"Urban Sabujayan beat Utopia 3-0 (S1 5-11, 11-9, 9-11; D 9-11, 11-8, 3-11; S2 8-11, 4-11)","tie":{"a":0,"b":3,"rubbers":{"S1":[[5,11],[11,9],[9,11]],"D":[[9,11],[11,8],[3,11]],"S2":[[8,11],[4,11]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Koustuv D"],"D":["Palash S","Soumaak J"],"S2":["Arunava G"]},"B":{"S1":["Rahul J"],"D":["Parikshit B","Pankaj B"],"S2":["Himanshu G"]}}},{"id":"CRM-B04","sport":"CRM","stage":"Group","group":"B","day":"Sat 12 Dec","a":"UPH","b":"USB","winner":"USB","summary":"Urban Sabujayan won by 8 wickets (Upohar E&C 146/1 in 8.0 ov, Urban Sabujayan 149/0 in 7.5 ov)","tie":null,"status":"Done"},{"id":"TT-03","sport":"TT","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"UDI","b":"URB","winner":"URB","summary":"Urbana beat Udita 3-0 (S1 5-11, 11-13; D 8-11, 9-11; S2 11-13, 6-11)","tie":{"a":0,"b":3,"rubbers":{"S1":[[5,11],[11,13]],"D":[[8,11],[9,11]],"S2":[[11,13],[6,11]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Aaryan R"],"D":["Amitava B","Soumya S"],"S2":["Raj"]},"B":{"S1":["Aarav D"],"D":["Apaar A","Aarav D"],"S2":["Sanjay D"]}}},{"id":"CRM-A06","sport":"CRM","stage":"Group","group":"A","day":"Sat 12 Dec","a":"UTU","b":"URB","winner":"URB","summary":"Urbana won by 104 runs (Urbana 186/6 in 8.0 ov, Utsav-Utsarg 82/7 in 8.0 ov)","tie":null,"status":"Done"},{"id":"TT-01","sport":"TT","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"UDI","b":"UTO","winner":"UTO","summary":"Utopia beat Udita 2-1 (S1 1-11, 11-9, 2-11; D 11-9, 8-11, 7-11; S2 11-6, 11-8)","tie":{"a":1,"b":2,"rubbers":{"S1":[[1,11],[11,9],[2,11]],"D":[[11,9],[8,11],[7,11]],"S2":[[11,6],[11,8]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Amitava B"],"D":["Aaryan R","Randeep B"],"S2":["Soumya S"]},"B":{"S1":["Soumaak J"],"D":["Arunava G","Palash S"],"S2":["Koustuv D"]}}},{"id":"CRM-B05","sport":"CRM","stage":"Group","group":"B","day":"Sat 12 Dec","a":"DSM","b":"UTO","winner":"DSM","summary":"Deeshari Megacity won by 34 runs (Deeshari Megacity 150/2 in 8.0 ov, Utopia 116/3 in 8.0 ov)","tie":null,"status":"Done"},{"id":"TT-09","sport":"TT","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"OZO","b":"USB","winner":"USB","summary":"Urban Sabujayan beat Ozone 3-0 (S1 1-11, 5-11; D 8-11, 5-11; S2 4-11, 6-11)","tie":{"a":0,"b":3,"rubbers":{"S1":[[1,11],[5,11]],"D":[[8,11],[5,11]],"S2":[[4,11],[6,11]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Siddhran G"],"D":["Arin T","Alakraj D"],"S2":["Dr. Shankar S"]},"B":{"S1":["Rahul J"],"D":["Himanshu G","Rishi B"],"S2":["Himanshu G"]}}},{"id":"CRM-A05","sport":"CRM","stage":"Group","group":"A","day":"Sat 12 Dec","a":"UTU","b":"OZO","winner":"UTU","summary":"Utsav-Utsarg won by 5 wickets (Ozone 112/5 in 8.0 ov, Utsav-Utsarg 116/3 in 7.3 ov)","tie":null,"status":"Done"},{"id":"TT-04","sport":"TT","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"UDI","b":"USB","winner":"USB","summary":"Urban Sabujayan beat Udita 3-0 (S1 3-11, 4-11; D 6-11, 5-11; S2 4-11, 4-11)","tie":{"a":0,"b":3,"rubbers":{"S1":[[3,11],[4,11]],"D":[[6,11],[5,11]],"S2":[[4,11],[4,11]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Randeep B"],"D":["Amitava B","Raj"],"S2":["Soumya S"]},"B":{"S1":["Rahul J"],"D":["Parikshit B","Pankaj B"],"S2":["Himanshu G"]}}},{"id":"CRW-03","sport":"CRW","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"UDI","b":"UPH","winner":"UDI","summary":"Udita won by 105 runs (Udita 117/1 in 6.0 ov, Upohar E&C 12/6 in 6.0 ov)","tie":null,"status":"Done"},{"id":"TT-05","sport":"TT","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"UTO","b":"OZO","winner":"OZO","summary":"Ozone beat Utopia 3-0 (S1 9-11, 11-7, 9-11; D 4-11, 7-11; S2 6-11, 5-11)","tie":{"a":0,"b":3,"rubbers":{"S1":[[9,11],[11,7],[9,11]],"D":[[4,11],[7,11]],"S2":[[6,11],[5,11]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Soumaak J"],"D":["Koustuv D","Palash S"],"S2":["Arunava G"]},"B":{"S1":["Siddhran G"],"D":["Arin T","Dr. Shankar S"],"S2":["Dr. Shankar S"]}}},{"id":"CRW-04","sport":"CRW","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"USB","b":"DSM","winner":"DSM","summary":"Deeshari Megacity won by 38 runs (Deeshari Megacity 59/4 in 6.0 ov, Urban Sabujayan 21/0 in 6.0 ov)","tie":null,"status":"Done"},{"id":"TT-10","sport":"TT","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"URB","b":"USB","winner":"URB","summary":"Urbana beat Urban Sabujayan 2-1 (S1 11-5, 11-5; D 11-9, 10-12, 11-5; S2 5-11, 6-11)","tie":{"a":2,"b":1,"rubbers":{"S1":[[11,5],[11,5]],"D":[[11,9],[10,12],[11,5]],"S2":[[5,11],[6,11]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Aarav D"],"D":["Parag M","Apaar A"],"S2":["Kaushik R"]},"B":{"S1":["Rahul J"],"D":["Pankaj B","Parikshit B"],"S2":["Himanshu G"]}}},{"id":"CRM-B06","sport":"CRM","stage":"Group","group":"B","day":"Sat 12 Dec","a":"DSM","b":"UPH","winner":"DSM","summary":"Deeshari Megacity won by 60 runs (Deeshari Megacity 145/1 in 8.0 ov, Upohar E&C 85/8 in 7.4 ov)","tie":null,"status":"Done"},{"id":"TT-02","sport":"TT","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"UDI","b":"OZO","winner":"OZO","summary":"Ozone beat Udita 2-1 (S1 8-11, 11-6, 11-9; D 12-14, 6-11; S2 7-11, 6-11)","tie":{"a":1,"b":2,"rubbers":{"S1":[[8,11],[11,6],[11,9]],"D":[[12,14],[6,11]],"S2":[[7,11],[6,11]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Raj"],"D":["Randeep B","Soumya S"],"S2":["Aaryan R"]},"B":{"S1":["Dr. Shankar S"],"D":["Arin T","Dr. Shankar S"],"S2":["Siddhran G"]}}},{"id":"CRM-A02","sport":"CRM","stage":"Group","group":"A","day":"Sat 12 Dec","a":"UDI","b":"URB","winner":"URB","summary":"Urbana won by 35 runs (Urbana 156/2 in 8.0 ov, Udita 121/4 in 8.0 ov)","tie":null,"status":"Done"},{"id":"TT-06","sport":"TT","stage":"Group","group":"RR","day":"Sat 12 Dec","a":"UTO","b":"URB","winner":"URB","summary":"Urbana beat Utopia 3-0 (S1 3-11, 4-11; D 8-11, 5-11; S2 7-11, 6-11)","tie":{"a":0,"b":3,"rubbers":{"S1":[[3,11],[4,11]],"D":[[8,11],[5,11]],"S2":[[7,11],[6,11]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Soumaak J"],"D":["Palash S","Arunava G"],"S2":["Souryadipto K"]},"B":{"S1":["Aarav D"],"D":["Aarav D","Parag M"],"S2":["Kaushik R"]}}},{"id":"CRW-06","sport":"CRW","stage":"Group","group":"RR","day":"Sun 13 Dec","a":"DSM","b":"UPH","winner":"DSM","summary":"Deeshari Megacity won by 38 runs (Deeshari Megacity 66/1 in 6.0 ov, Upohar E&C 28/4 in 6.0 ov)","tie":null,"status":"Done"},{"id":"TEN-03","sport":"TEN","stage":"Group","group":"RR","day":"Sun 13 Dec","a":"UTO","b":"UTU","winner":"UTU","summary":"Utsav-Utsarg beat Utopia 3-0 (S1 3-6; D 2-6; S2 0-1)","tie":{"a":0,"b":3,"rubbers":{"S1":[[3,6]],"D":[[2,6]],"S2":[[0,1]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Vikas M"],"D":["Aahandev M","Vikas M"]},"B":{}}},{"id":"CRW-01","sport":"CRW","stage":"Group","group":"RR","day":"Sun 13 Dec","a":"UDI","b":"USB","winner":"UDI","summary":"Udita won by 1 runs (Udita 44/3 in 6.0 ov, Urban Sabujayan 43/2 in 6.0 ov)","tie":null,"status":"Done"},{"id":"TEN-02","sport":"TEN","stage":"Group","group":"RR","day":"Sun 13 Dec","a":"UDI","b":"UTU","winner":"UDI","summary":"Udita beat Utsav-Utsarg 3-0 (S1 6-1; D 6-3; S2 1-0)","tie":{"a":3,"b":0,"rubbers":{"S1":[[6,1]],"D":[[6,3]],"S2":[[1,0]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Arjun R"],"D":["Sohom B","Shiv"],"S2":["Soumya S"]},"B":{"S1":["Pratik M"],"D":["Anurag R","Pratik M"]}}},{"id":"CRW-05","sport":"CRW","stage":"Group","group":"RR","day":"Sun 13 Dec","a":"USB","b":"UPH","winner":"USB","summary":"Urban Sabujayan won by 5 wickets (Upohar E&C 29/1 in 6.0 ov, Urban Sabujayan 31/3 in 2.1 ov)","tie":null,"status":"Done"},{"id":"TEN-01","sport":"TEN","stage":"Group","group":"RR","day":"Sun 13 Dec","a":"UDI","b":"UTO","winner":"UDI","summary":"Udita beat Utopia 3-0 (S1 6-3; D 6-0; S2 1-0)","tie":{"a":3,"b":0,"rubbers":{"S1":[[6,3]],"D":[[6,0]],"S2":[[1,0]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{},"B":{"S1":["Vikas M"],"D":["Vikas M","Aahandev M"],"S2":["Aahandev M"]}}},{"id":"TT-SF1","sport":"TT","stage":"Semi","group":"","day":"Sun 13 Dec","a":"URB","b":"UTO","winner":"URB","summary":"Urbana beat Utopia 2-1 (S1 11-7, 11-9; D 11-5, 8-11, 7-11; S2 11-7, 12-10)","tie":{"a":2,"b":1,"rubbers":{"S1":[[11,7],[11,9]],"D":[[11,5],[8,11],[7,11]],"S2":[[11,7],[12,10]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Aarav D"],"D":["Apaar A","Parag M"],"S2":["Kaushik R"]},"B":{"S1":["Arunava G"],"D":["Souryadipto K","Soumaak J"],"S2":["Koustuv D"]}}},{"id":"CRM-B02","sport":"CRM","stage":"Group","group":"B","day":"Sun 13 Dec","a":"UPH","b":"UTO","winner":"UPH","summary":"Upohar E&C won by 7 wickets (Utopia 122/4 in 8.0 ov, Upohar E&C 124/1 in 6.1 ov)","tie":null,"status":"Done"},{"id":"TT-SF2","sport":"TT","stage":"Semi","group":"","day":"Sun 13 Dec","a":"USB","b":"OZO","winner":"USB","summary":"Urban Sabujayan beat Ozone 2-0 (S1 11-6, 11-7; D 9-11, 11-7, 11-9)","tie":{"a":2,"b":0,"rubbers":{"S1":[[11,6],[11,7]],"D":[[9,11],[11,7],[11,9]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Himanshu G"],"D":["Himanshu G","Pankaj B"],"S2":["Rahul J"]},"B":{"S1":["Dr. Shankar S"],"D":["Dr. Shankar S","Arin T"],"S2":["Siddhran G"]}}},{"id":"TEN-05","sport":"TEN","stage":"Group","group":"RR","day":"Sun 13 Dec","a":"UTU","b":"UDI","winner":"UDI","summary":"Udita beat Utsav-Utsarg 3-0 (S1 4-6; D 0-6; S2 0-1)","tie":{"a":0,"b":3,"rubbers":{"S1":[[4,6]],"D":[[0,6]],"S2":[[0,1]]},"inPlay":"","walkover":"","friendly":""},"status":"Done"},{"id":"TT-F","sport":"TT","stage":"Final","group":"","day":"Sun 13 Dec","a":"URB","b":"USB","winner":"URB","summary":"Urbana beat Urban Sabujayan 2-0 (S1 11-1, 11-9, 11-3; D 9-11, 11-8, 8-11, 11-4, 11-8)","tie":{"a":2,"b":0,"rubbers":{"S1":[[11,1],[11,9],[11,3]],"D":[[9,11],[11,8],[8,11],[11,4],[11,8]]},"inPlay":"","walkover":"","friendly":""},"status":"Done","players":{"A":{"S1":["Aarav D"],"D":["Aarav D","Kaushik R"],"S2":["Kaushik R"]},"B":{"S1":["Rahul J"],"D":["Himanshu G","Pankaj B"],"S2":["Himanshu G"]}}},{"id":"CRM-SF1","sport":"CRM","stage":"Semi","group":"","day":"Sun 13 Dec","a":"URB","b":"USB","winner":"URB","summary":"Urbana won by 8 wickets (Urban Sabujayan 69/8 in 7.5 ov, Urbana 70/0 in 3.3 ov)","tie":null,"status":"Done"},{"id":"TEN-04","sport":"TEN","stage":"Group","group":"RR","day":"Sun 13 Dec","a":"UTO","b":"UDI","winner":"UDI","summary":"Udita beat Utopia 3-0 (S1 2-6; D 0-6; S2 0-1)","tie":{"a":0,"b":3,"rubbers":{"S1":[[2,6]],"D":[[0,6]],"S2":[[0,1]]},"inPlay":"","walkover":"","friendly":""},"status":"Done"},{"id":"CRM-SF2","sport":"CRM","stage":"Semi","group":"","day":"Sun 13 Dec","a":"DSM","b":"UDI","winner":"DSM","summary":"Deeshari Megacity won by 29 runs (Deeshari Megacity 136/2 in 8.0 ov, Udita 107/3 in 8.0 ov)","tie":null,"status":"Done"},{"id":"TEN-06","sport":"TEN","stage":"Group","group":"RR","day":"Sun 13 Dec","a":"UTO","b":"UTU","winner":"UTU","summary":"Utsav-Utsarg beat Utopia 3-0 (S1 3-6; D 5-6; S2 0-1)","tie":{"a":0,"b":3,"rubbers":{"S1":[[3,6]],"D":[[5,6]],"S2":[[0,1]]},"inPlay":"","walkover":"","friendly":""},"status":"Done"},{"id":"CRW-F","sport":"CRW","stage":"Final","group":"","day":"Sun 13 Dec","a":"DSM","b":"UDI","winner":"DSM","summary":"Deeshari Megacity won by 8 wickets (Udita 34/5 in 6.0 ov, Deeshari Megacity 37/0 in 1.3 ov)","tie":null,"status":"Done"},{"id":"TEN-F","sport":"TEN","stage":"Final","group":"","day":"Sun 13 Dec","a":"UDI","b":"UTU","winner":"UDI","summary":"Udita beat Utsav-Utsarg 3-0 (S1 6-0; D 6-0; S2 1-0)","tie":{"a":3,"b":0,"rubbers":{"S1":[[6,0]],"D":[[6,0]],"S2":[[1,0]]},"inPlay":"","walkover":"","friendly":""},"status":"Done"},{"id":"CRM-F","sport":"CRM","stage":"Final","group":"","day":"Sun 13 Dec","a":"URB","b":"DSM","winner":"","summary":"Abandoned for rain. Title shared by Urbana and Deeshari Megacity.","tie":null,"status":"Done"}],"standings":{"TT":{"RR":[{"team":"URB","p":4,"w":4,"l":0,"pts":22},{"team":"USB","p":4,"w":3,"l":1,"pts":19},{"team":"OZO","p":4,"w":2,"l":2,"pts":12},{"team":"UTO","p":4,"w":1,"l":3,"pts":5},{"team":"UDI","p":4,"w":0,"l":4,"pts":2}]},"TEN":{"RR":[{"team":"UDI","p":4,"w":4,"l":0,"pts":24},{"team":"UTU","p":4,"w":2,"l":2,"pts":12},{"team":"UTO","p":4,"w":0,"l":4,"pts":0}]},"CRM":{"A":[{"team":"URB","p":3,"w":3,"l":0,"pts":15},{"team":"UDI","p":3,"w":1,"l":2,"pts":5},{"team":"OZO","p":3,"w":1,"l":2,"pts":5},{"team":"UTU","p":3,"w":1,"l":2,"pts":5}],"B":[{"team":"DSM","p":3,"w":3,"l":0,"pts":15},{"team":"USB","p":3,"w":2,"l":1,"pts":10},{"team":"UPH","p":3,"w":1,"l":2,"pts":5},{"team":"UTO","p":3,"w":0,"l":3,"pts":0}]},"CRW":{"RR":[{"team":"DSM","p":3,"w":3,"l":0,"pts":15},{"team":"UDI","p":3,"w":2,"l":1,"pts":10},{"team":"USB","p":3,"w":1,"l":2,"pts":5},{"team":"UPH","p":3,"w":0,"l":3,"pts":0}]}},"overall":[{"team":"UDI","name":"Udita","total":96,"bySport":{"TT":2,"TEN":44,"CRM":20,"CRW":30}},{"team":"USB","name":"Urban Sabujayan","total":79,"bySport":{"TT":34,"CRM":25,"CRW":20}},{"team":"URB","name":"Urbana","total":62,"bySport":{"TT":47,"CRM":15}},{"team":"DSM","name":"Deeshari Megacity","total":55,"bySport":{"CRM":15,"CRW":40}},{"team":"UTU","name":"Utsav-Utsarg","total":37,"bySport":{"TEN":32,"CRM":5}},{"team":"OZO","name":"Ozone","total":29,"bySport":{"TT":24,"CRM":5}},{"team":"UTO","name":"Utopia","total":29,"bySport":{"TT":17,"TEN":12,"CRM":0}},{"team":"UPH","name":"Upohar E&C","total":20,"bySport":{"CRM":5,"CRW":15}}]};
+var PICTURES = ["DSM-CRM","DSM-CRW","OZO-CRM","OZO-TT","UDI-CRM","UDI-CRW","UDI-TEN","UDI-TT","UPH-CRM","UPH-CRW","URB-CRM","URB-TT","USB-CRM","USB-CRW","USB-TT","UTO-CRM","UTO-TEN","UTO-TT","UTU-CRM","UTU-TEN"];
+var EXEC = "https://script.google.com/macros/s/AKfycbyNEUmFktS7KAe4Z-94SzJ7ktvw5tGH4baEgx8N-QFSaXIubrIkLDIc5fd0oZd93qSy/exec";
+var TEAMS = {
+  UDI: { name: 'Udita', c: '#ff7b72', t: { TEN: 'Champions', CRW: 'Runners-up', CRM: 'Semi-finalists', TT: 'Group stage' } },
+  USB: { name: 'Urban Sabujayan', c: '#2ec4b6', t: { TT: 'Runners-up', CRM: 'Semi-finalists', CRW: 'Third in the group' } },
+  URB: { name: 'Urbana', c: '#ff9f1c', t: { TT: 'Champions', CRM: 'Joint champions' } },
+  DSM: { name: 'Deeshari Megacity', c: '#ffd166', t: { CRW: 'Champions', CRM: 'Joint champions' } },
+  UTU: { name: 'Utsav-Utsarg', c: '#4cc9f0', t: { TEN: 'Runners-up', CRM: 'Group stage' } },
+  OZO: { name: 'Ozone', c: '#ff8fab', t: { TT: 'Semi-finalists', CRM: 'Group stage' } },
+  UTO: { name: 'Utopia', c: '#b8a2ff', t: { TT: 'Semi-finalists', TEN: 'Group stage', CRM: 'Group stage' } },
+  UPH: { name: 'Upohar E&C', c: '#a3e36b', t: { CRM: 'Group stage', CRW: 'Group stage' } }
+};
+var SPORTS = { TT: ['Table tennis', '#ff9f1c'], TEN: ['Tennis', '#d4f04a'], CRM: ["Men's cricket", '#8fb0ff'], CRW: ["Women's cricket", '#ff8fbd'] };
+var STORY = ['Udita welcomes you', 'On the field', 'While you were sleeping', 'The rain final', 'Overall champions', 'Thank you'];
+
+function $(id) { return document.getElementById(id); }
+function el(tag, props, kids) {
+  var n = document.createElement(tag);
+  for (var k in props) { if (k === 'text') n.textContent = props[k]; else if (k.slice(0, 2) === 'on') n[k] = props[k]; else n.setAttribute(k, props[k]); }
+  (kids || []).forEach(function (c) { if (c) n.append(c); });
+  return n;
+}
+function name(code) { return TEAMS[code] ? TEAMS[code].name : code; }
+
+// ---------- one match: a single line that opens into the full score
+function shortResult(f) {
+  if (/abandoned/i.test(f.summary)) return 'Rain, shared';
+  var m = f.summary.match(/won by (\d+) (run|wicket)/);
+  if (m) return 'by ' + m[1] + (m[2] === 'run' ? ' run' : ' wkt') + (m[1] === '1' ? '' : 's');
+  if (f.tie) return Math.max(f.tie.a, f.tie.b) + '–' + Math.min(f.tie.a, f.tie.b);
+  return '';
+}
+function matchRow(f, sportLabel) {
+  var won = f.winner === f.a || f.winner === f.b ? f.winner : '';
+  var first = won || f.a, second = first === f.a ? f.b : f.a;
+  var who = el('span', { class: 'who' }, [el('b', { text: name(first) }), (won ? ' beat ' : ' v ') + name(second)]);
+  var more = el('div', { class: 'more' }, [el('div', { class: 'soft', text: [SPORTS[f.sport][0], f.stage === 'Group' ? 'group match' : f.stage.toLowerCase(), f.day].join(', ') })]);
+  var rubbers = f.tie && f.tie.rubbers || {};
+  var names = { S1: 'Singles 1', D: 'Doubles', S2: 'Singles 2' };
+  var rows = Object.keys(names).filter(function (s) { return rubbers[s] && rubbers[s].length; });
+  if (!rows.length) more.append(el('div', { text: f.summary }));
+  else {
+    more.append(el('div', { text: 'Scores are ' + name(f.a) + ' first.' }));
+    rows.forEach(function (s) {
+      var p = f.players || { A: {}, B: {} };
+      var line = [(p.A[s] || []).join(' and '), (p.B[s] || []).join(' and ')].filter(Boolean).join(' v ');
+      more.append(el('div', { class: 'rub' }, [
+        el('span', {}, [el('b', { text: names[s] + (f.tie.friendly === s ? ' (friendly)' : '') }), el('div', { class: 'soft', text: line })]),
+        el('span', { text: rubbers[s].map(function (g) { return g[0] + '-' + g[1]; }).join(', ') })]));
+    });
+  }
+  return el('details', { class: 'm' }, [el('summary', {}, [
+    el('span', { class: 'st', text: sportLabel || (f.stage === 'Group' ? 'Group' : f.stage === 'Semi' ? 'Semi' : f.stage) }),
+    who, el('span', { class: 'res', text: f.status === 'Done' ? shortResult(f) : 'Not played' })]), more]);
+}
+
+// ---------- pictures
+var viewer = $('viewer');
+function openPic(file, label) {
+  $('big').src = 'img/' + file + '.webp'; $('big').alt = label;
+  $('save').href = 'img/' + file + '.webp'; $('save').setAttribute('download', 'uphoria-' + file + '.webp');
+  viewer.showModal(); viewer.scrollTop = 0;
+  history.pushState({ pic: 1 }, '');
+}
+// The phone's Back button closes the picture instead of leaving the page.
+function closePic() { if (history.state && history.state.pic) history.back(); else viewer.close(); }
+$('close').onclick = closePic;
+viewer.addEventListener('cancel', function (e) { e.preventDefault(); closePic(); });
+window.addEventListener('popstate', function () { if (viewer.open) viewer.close(); });
+function pic(file, label, wide) {
+  return el('button', { type: 'button', class: wide ? 'pic wide' : 'pic', onclick: function () { openPic(file, label); } },
+    [el('img', { src: 'img/' + file + '-t.webp', alt: '', loading: 'lazy', width: 360, height: wide ? 203 : 450 }), el('span', { text: label })]);
+}
+
+// ---------- complex circles and panel
+var open = '';
+Object.keys(TEAMS).forEach(function (code) {
+  $('teams').append(el('button', { type: 'button', 'data-team': code, style: '--c:' + TEAMS[code].c, 'aria-label': TEAMS[code].name, title: TEAMS[code].name, 'aria-expanded': 'false', onclick: function () { showTeam(open === code ? '' : code); } },
+    [el('span', { text: code })]));
+});
+function showTeam(code) {
+  open = code;
+  var box = $('panel'); box.textContent = '';
+  [].forEach.call($('teams').children, function (b) { b.setAttribute('aria-expanded', String(b.getAttribute('data-team') === code)); });
+  history.replaceState(history.state, '', location.pathname + (code ? '?team=' + code : '') + location.hash);
+  if (!code) return;
+  var t = TEAMS[code], total = R.overall.filter(function (o) { return o.team === code; })[0] || { total: 0, bySport: {} };
+  var body = el('div', { class: 'in' }, [el('div', { class: 'soft', text: total.total + ' championship points' })]);
+  Object.keys(SPORTS).filter(function (s) { return t.t[s]; }).forEach(function (s) {
+    var games = R.fixtures.filter(function (f) { return f.sport === s && (f.a === code || f.b === code); }).reverse();
+    body.append(el('h2', { style: 'margin:14px 0 2px;color:' + SPORTS[s][1], text: SPORTS[s][0] + ': ' + t.t[s].toLowerCase() }));
+    games.forEach(function (f) { body.append(matchRow(f)); });
+  });
+  var shots = Object.keys(SPORTS).filter(function (s) { return PICTURES.indexOf(code + '-' + s) >= 0; });
+  if (shots.length) body.append(el('h2', { style: 'margin:16px 0 8px', text: 'Team pictures' }),
+    el('div', { class: 'grid' }, shots.map(function (s) { return pic('team-' + code + '-' + s, SPORTS[s][0]); })));
+  var share = el('button', { type: 'button', class: 'share', text: 'Share this page', onclick: function () {
+    var url = location.origin + location.pathname + '?team=' + code;
+    if (navigator.share) navigator.share({ title: 'Uphoria 2026: ' + t.name, url: url }).catch(function () {});
+    else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { share.textContent = 'Link copied'; }, function () { share.textContent = url; });
+    else share.textContent = url;
+  } });
+  body.append(share);
+  box.append(el('div', { class: 'panel', style: '--c:' + t.c }, [
+    el('header', {}, [el('h2', { text: t.name }), el('button', { type: 'button', text: 'Close', onclick: function () { showTeam(''); $('teams').querySelector('[data-team=' + code + ']').focus(); } })]), body]));
+}
+
+// ---------- points
+var best = Math.max.apply(null, R.overall.map(function (o) { return o.total; }));
+R.overall.forEach(function (o, i) {
+  $('points').append(el('div', { class: 'pts' }, [el('i', { text: i + 1 }),
+    el('span', {}, [o.name, el('em', { style: '--c:' + (TEAMS[o.team] || {}).c + ';width:' + Math.max(3, Math.round(o.total / best * 100)) + '%' })]),
+    el('b', { text: o.total })]));
+});
+
+// ---------- results by sport
+function showSport(s, all) {
+  [].forEach.call($('tabs').children, function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-sport') === s)); });
+  var list = R.fixtures.filter(function (f) { return f.sport === s; }).reverse();
+  var knock = list.filter(function (f) { return f.stage !== 'Group'; });
+  var show = all || !knock.length ? list : knock;
+  var box = $('matches'); box.textContent = '';
+  show.forEach(function (f) { box.append(matchRow(f)); });
+  if (show.length < list.length) box.append(el('button', { type: 'button', class: 'all', text: 'Show all ' + list.length + ' matches', onclick: function () { showSport(s, true); } }));
+  var tables = $('tables'); tables.textContent = '';
+  var groups = R.standings[s] || {};
+  Object.keys(groups).forEach(function (g) {
+    var table = el('table', {}, [el('tr', {}, [el('th', { text: g === 'RR' ? 'League table' : 'Group ' + g }), el('th', { text: 'Played' }), el('th', { text: 'Won' }), el('th', { text: 'Lost' }), el('th', { text: 'Points' })])]);
+    groups[g].forEach(function (r) {
+      table.append(el('tr', {}, [el('td', {}, [el('span', { class: 'dot', style: '--c:' + (TEAMS[r.team] || {}).c }), name(r.team)]),
+        el('td', { text: r.p }), el('td', { text: r.w }), el('td', { text: r.l }), el('td', { text: r.pts })]));
+    });
+    tables.append(el('div', { class: 'box', style: 'margin-top:8px' }, [table]));
+  });
+}
+Object.keys(SPORTS).forEach(function (s) {
+  $('tabs').append(el('button', { type: 'button', 'data-sport': s, style: '--c:' + SPORTS[s][1], text: SPORTS[s][0], onclick: function () { showSport(s); } }));
+});
+showSport('TT');
+
+Object.keys(SPORTS).forEach(function (s) { $('onepagers').append(pic('onepager-' + s, SPORTS[s][0], true)); });
+STORY.forEach(function (label, i) { $('story').append(pic('story-' + (i + 1), label)); });
+Object.keys(SPORTS).forEach(function (s) { $('sportpics').append(pic('sport-' + s, SPORTS[s][0])); });
+
+var wanted = (location.search.match(/[?&]team=([A-Z]+)/) || [])[1];
+if (TEAMS.hasOwnProperty(wanted)) showTeam(wanted);
+
+// ---------- visit count: real visits, one per phone per day, shown once there are at least 100.
+(function () {
+  if (!EXEC || !window.fetch) return;
+  var today = new Date().toDateString(), seen = false;
+  try { seen = localStorage.getItem('eu_visit') === today; } catch (e) {}
+  fetch(EXEC, { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ fn: 'visit', args: [!seen] }) })
+    .then(function (r) { return r.json(); })
+    .then(function (r) {
+      if (!r.ok) return;
+      try { localStorage.setItem('eu_visit', today); } catch (e) {}
+      if (r.n >= 100) { $('visits').textContent = r.n.toLocaleString('en-IN') + ' visits since 14 December'; $('visits').hidden = false; }
+    }).catch(function () {});
+})();
+</script>
+</body>
+</html>
